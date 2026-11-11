@@ -57,6 +57,8 @@ Edit [`src/data/events.json`](src/data/events.json). Each event looks like:
   (filename of an image in `src/assets/img/`) with `"photoAlt"` and
   optionally `"photoPos"` (CSS object-position, to aim the crop at the
   face), or a `"photos": [{ "file", "alt", "pos" }]` array for multiple.
+  A photo filename may also be `{ "en": "...", "nl": "..." }` to show a
+  language-specific image (e.g. a flyer that exists in both languages).
 - Optional `"photosUrl": "https://..."` on an event — shows an
   "Event photos ↗" link on its agenda card (e.g. a OneDrive album of a
   past event).

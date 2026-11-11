@@ -93,15 +93,15 @@ function fmt(text) {
             <span v-if="entryPhotos(entry).length" class="programme-photos">
               <button
                 v-for="photo in entryPhotos(entry)"
-                :key="photo.file"
+                :key="pick(photo.file)"
                 type="button"
                 class="programme-photo-btn"
                 :aria-label="`${t('agenda.showPhotoOf')} ${photo.alt || ''}`"
-                @click="lightbox = { src: photoSrc(photo.file), alt: photo.alt || '' }"
+                @click="lightbox = { src: photoSrc(pick(photo.file)), alt: photo.alt || '' }"
               >
                 <img
                   class="programme-photo"
-                  :src="photoSrc(photo.file)"
+                  :src="photoSrc(pick(photo.file))"
                   :alt="photo.alt || ''"
                   :style="photo.pos ? { objectPosition: photo.pos } : null"
                   loading="lazy"
@@ -118,15 +118,15 @@ function fmt(text) {
             <span v-if="note.photos.length" class="note-photos">
               <button
                 v-for="photo in note.photos"
-                :key="photo.file"
+                :key="pick(photo.file)"
                 type="button"
                 class="note-photo-btn"
                 :aria-label="`${t('agenda.showPhotoOf')} ${photo.alt}`"
-                @click="lightbox = { src: photoSrc(photo.file), alt: photo.alt }"
+                @click="lightbox = { src: photoSrc(pick(photo.file)), alt: photo.alt }"
               >
                 <img
                   class="note-photo"
-                  :src="photoSrc(photo.file)"
+                  :src="photoSrc(pick(photo.file))"
                   :alt="photo.alt"
                   :style="photo.pos ? { objectPosition: photo.pos } : null"
                   loading="lazy"
@@ -254,15 +254,15 @@ function fmt(text) {
                 <span v-if="entryPhotos(entry).length" class="programme-photos">
                   <button
                     v-for="photo in entryPhotos(entry)"
-                    :key="photo.file"
+                    :key="pick(photo.file)"
                     type="button"
                     class="programme-photo-btn"
                     :aria-label="`${t('agenda.showPhotoOf')} ${photo.alt || ''}`"
-                    @click="lightbox = { src: photoSrc(photo.file), alt: photo.alt || '' }"
+                    @click="lightbox = { src: photoSrc(pick(photo.file)), alt: photo.alt || '' }"
                   >
                     <img
                       class="programme-photo"
-                      :src="photoSrc(photo.file)"
+                      :src="photoSrc(pick(photo.file))"
                       :alt="photo.alt || ''"
                       :style="photo.pos ? { objectPosition: photo.pos } : null"
                       loading="lazy"
@@ -277,15 +277,15 @@ function fmt(text) {
                 <span v-if="note.photos.length" class="note-photos">
                   <button
                     v-for="photo in note.photos"
-                    :key="photo.file"
+                    :key="pick(photo.file)"
                     type="button"
                     class="note-photo-btn"
                     :aria-label="`${t('agenda.showPhotoOf')} ${photo.alt}`"
-                    @click="lightbox = { src: photoSrc(photo.file), alt: photo.alt }"
+                    @click="lightbox = { src: photoSrc(pick(photo.file)), alt: photo.alt }"
                   >
                     <img
                       class="note-photo"
-                      :src="photoSrc(photo.file)"
+                      :src="photoSrc(pick(photo.file))"
                       :alt="photo.alt"
                       :style="photo.pos ? { objectPosition: photo.pos } : null"
                       loading="lazy"

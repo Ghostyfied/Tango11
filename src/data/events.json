@@ -284,7 +284,10 @@
         "item": {
           "en": "At the same time: free [beginners class](beginners/) by Alfonsina & Michael (until 19:00)",
           "nl": "Tegelijkertijd: gratis [beginnersles](beginners/) door Alfonsina & Michael (tot 19:00)"
-        }
+        },
+        "photo": { "en": "beginners-flyer-nov-en.jpeg", "nl": "beginners-flyer-nov-nl.jpeg" },
+        "photoAlt": "Free beginners class flyer — Sunday 15 November",
+        "photoPos": "50% 0%"
       },
       {
         "time": "21:30",
