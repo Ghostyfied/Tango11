@@ -1,0 +1,1 @@
+var e=``+new URL(`beginners-flyer-nov-en-D4qtlIEc.jpeg`,import.meta.url).href,t=``+new URL(`beginners-flyer-nov-nl-BU64w_rD.jpeg`,import.meta.url).href;export{e as n,t};
