@@ -60,7 +60,11 @@ function fmt(text) {
     .replaceAll('>', '&gt;')
   return escaped
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-    .replace(/\[([^\]]+)\]\(([^)\s"]+)\)/g, '<a href="$2">$1</a>')
+    .replace(/\[([^\]]+)\]\(([^)\s"]+)\)/g, (_, label, url) =>
+      url.startsWith('http')
+        ? `<a href="${url}" target="_blank" rel="noopener">${label}</a>`
+        : `<a href="${url}">${label}</a>`,
+    )
 }
 </script>
 
