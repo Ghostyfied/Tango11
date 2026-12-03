@@ -314,7 +314,10 @@
         "item": {
           "en": "Mini marathon, part one — DJ **Emre Duyu** (Istanbul), partnered by **Erdi Arslan**",
           "nl": "Mini-marathon, deel één — DJ **Emre Duyu** (Istanbul), samen met **Erdi Arslan**"
-        }
+        },
+        "photo": "DJ_emre.jpeg",
+        "photoAlt": "DJ Emre Duyu",
+        "photoPos": "48% 38%"
       },
       {
         "time": "17:30",
