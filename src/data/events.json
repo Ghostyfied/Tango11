@@ -259,13 +259,98 @@
   {
     "date": "2026-11-15",
     "title": "Alma del Sur · V",
-    "programme": [],
-    "registration": "fundamentos"
+    "programme": [
+      {
+        "time": "18:00",
+        "item": {
+          "en": "Workshop milonga (advanced level) by **Alejandro Beron & Kelly Lettieri** (until 19:00)",
+          "nl": "Workshop milonga (gevorderden) door **Alejandro Beron & Kelly Lettieri** (tot 19:00)"
+        },
+        "photos": [
+          {
+            "file": "alejandro-kelly-3.jpeg",
+            "alt": "Alejandro Beron & Kelly Lettieri",
+            "pos": "50% 34%"
+          },
+          {
+            "file": "alejandro-kelly-1.jpeg",
+            "alt": "Alejandro Beron & Kelly Lettieri performing",
+            "pos": "52% 40%"
+          }
+        ]
+      },
+      {
+        "time": "18:00",
+        "item": {
+          "en": "At the same time: free [beginners class](beginners/) by Alfonsina & Michael (until 19:00)",
+          "nl": "Tegelijkertijd: gratis [beginnersles](beginners/) door Alfonsina & Michael (tot 19:00)"
+        },
+        "photo": { "en": "beginners-flyer-nov-en.jpeg", "nl": "beginners-flyer-nov-nl.jpeg" },
+        "photoAlt": "Free beginners class flyer — Sunday 15 November",
+        "photoPos": "50% 0%"
+      },
+      {
+        "time": "21:30",
+        "item": {
+          "en": "Performance in the salon by **Alejandro Beron & Kelly Lettieri**",
+          "nl": "Optreden in de salon van **Alejandro Beron & Kelly Lettieri**"
+        },
+        "photo": "alejandro-kelly-2.jpeg",
+        "photoAlt": "Alejandro Beron & Kelly Lettieri",
+        "photoPos": "50% 28%"
+      }
+    ]
   },
   {
     "date": "2026-12-20",
     "title": "Alma del Sur · VI",
-    "programme": [],
+    "subtitle": {
+      "en": "Mini marathon! A long milonga from 15:00 to 24:00 with DJ Emre Duyu, coming from Istanbul especially for this edition, partnered by his friend Erdi Arslan.",
+      "nl": "Mini-marathon! Een lange milonga van 15:00 tot 24:00 uur met DJ Emre Duyu, die speciaal voor deze editie uit Istanbul komt, samen met zijn vriend Erdi Arslan."
+    },
+    "programme": [
+      {
+        "time": "15:00",
+        "item": {
+          "en": "Mini marathon, part one — DJ **Emre Duyu** (Istanbul), partnered by **Erdi Arslan**",
+          "nl": "Mini-marathon, deel één — DJ **Emre Duyu** (Istanbul), samen met **Erdi Arslan**"
+        }
+      },
+      {
+        "time": "17:30",
+        "item": {
+          "en": "Break — go for dinner nearby ([list of restaurants](https://docs.google.com/document/d/e/2PACX-1vR5SSCCw4GTTamJdutWcEnxkJPiEZeI30u4TKl0OrycvGRde-Dq5JCz3zPbobkFOMbWjSqjLpU-nVtz/pub)) and/or take the Taste of Fundamentals workshop by **Lucas & Mira** (until 19:00) — register below",
+          "nl": "Pauze — ga uit eten in de buurt ([lijst met restaurants](https://docs.google.com/document/d/e/2PACX-1vR5SSCCw4GTTamJdutWcEnxkJPiEZeI30u4TKl0OrycvGRde-Dq5JCz3zPbobkFOMbWjSqjLpU-nVtz/pub)) en/of volg de workshop Taste of Fundamentals van **Lucas & Mira** (tot 19:00) — inschrijven hieronder"
+        }
+      },
+      {
+        "time": "19:00",
+        "item": {
+          "en": "Mini marathon, part two — until 24:00",
+          "nl": "Mini-marathon, deel twee — tot 24:00 uur"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "text": {
+          "en": "A **surprise performance** during the evening.",
+          "nl": "Een **verrassingsoptreden** in de loop van de avond."
+        }
+      },
+      {
+        "text": {
+          "en": "Entrance milonga: €18 · workshop: €15 per person.",
+          "nl": "Entree milonga: €18 · workshop: €15 per persoon."
+        }
+      },
+      {
+        "text": {
+          "en": "Free parking around the venue.",
+          "nl": "Gratis parkeren rond de locatie."
+        }
+      }
+    ],
     "registration": "fundamentos"
   }
 ]
