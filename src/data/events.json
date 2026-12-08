@@ -310,18 +310,14 @@
     },
     "programme": [
       {
-        "time": "14:00",
-        "item": {
-          "en": "Taste of Fundamentals workshop by **Lucas & Mira** (until 15:30) — register below",
-          "nl": "Workshop Taste of Fundamentals van **Lucas & Mira** (tot 15:30) — inschrijven hieronder"
-        }
-      },
-      {
         "time": "14:30",
         "item": {
-          "en": "At the same time: free [beginners class](beginners/) by Lucas & Mira (until 15:30)",
-          "nl": "Tegelijkertijd: gratis [beginnersles](beginners/) door Lucas & Mira (tot 15:30)"
-        }
+          "en": "Free [beginners class](beginners/) by **Lucas & Mira** (until 15:30)",
+          "nl": "Gratis [beginnersles](beginners/) door **Lucas & Mira** (tot 15:30)"
+        },
+        "photo": "lucas-mira.jpg",
+        "photoAlt": "Lucas Malec & Mira van de Griendt",
+        "photoPos": "40% 24%"
       },
       {
         "time": "15:30",
