@@ -305,33 +305,33 @@
     "date": "2026-12-20",
     "title": "Alma del Sur · VI",
     "subtitle": {
-      "en": "A long milonga from 15:00 to 24:00 with DJ Emre Duyu, coming from Istanbul especially for this edition, partnered by his friend Erdi Arslan.",
-      "nl": "Een lange milonga van 15:00 tot 24:00 uur met DJ Emre Duyu, die speciaal voor deze editie uit Istanbul komt, samen met zijn vriend Erdi Arslan."
+      "en": "A long milonga from 15:30 to 24:00 with DJ Emre Duyu, coming from Istanbul especially for this edition, partnered by his friend Erdi Arslan.",
+      "nl": "Een lange milonga van 15:30 tot 24:00 uur met DJ Emre Duyu, die speciaal voor deze editie uit Istanbul komt, samen met zijn vriend Erdi Arslan."
     },
     "programme": [
       {
-        "time": "15:00",
+        "time": "14:00",
         "item": {
-          "en": "Milonga, part one — DJ **Emre Duyu** (Istanbul), partnered by **Erdi Arslan**",
-          "nl": "Milonga, deel één — DJ **Emre Duyu** (Istanbul), samen met **Erdi Arslan**"
+          "en": "Taste of Fundamentals workshop by **Lucas & Mira** (until 15:30) — register below",
+          "nl": "Workshop Taste of Fundamentals van **Lucas & Mira** (tot 15:30) — inschrijven hieronder"
+        }
+      },
+      {
+        "time": "14:30",
+        "item": {
+          "en": "At the same time: free [beginners class](beginners/) (until 15:30)",
+          "nl": "Tegelijkertijd: gratis [beginnersles](beginners/) (tot 15:30)"
+        }
+      },
+      {
+        "time": "15:30",
+        "item": {
+          "en": "Milonga — DJ **Emre Duyu** (Istanbul), partnered by **Erdi Arslan** (until 24:00)",
+          "nl": "Milonga — DJ **Emre Duyu** (Istanbul), samen met **Erdi Arslan** (tot 24:00 uur)"
         },
         "photo": "DJ_emre.jpeg",
         "photoAlt": "DJ Emre Duyu",
         "photoPos": "48% 38%"
-      },
-      {
-        "time": "17:30",
-        "item": {
-          "en": "Break — go for dinner nearby ([list of restaurants](https://docs.google.com/document/d/e/2PACX-1vR5SSCCw4GTTamJdutWcEnxkJPiEZeI30u4TKl0OrycvGRde-Dq5JCz3zPbobkFOMbWjSqjLpU-nVtz/pub)) and/or take the Taste of Fundamentals workshop by **Lucas & Mira** (until 19:00) — register below",
-          "nl": "Pauze — ga uit eten in de buurt ([lijst met restaurants](https://docs.google.com/document/d/e/2PACX-1vR5SSCCw4GTTamJdutWcEnxkJPiEZeI30u4TKl0OrycvGRde-Dq5JCz3zPbobkFOMbWjSqjLpU-nVtz/pub)) en/of volg de workshop Taste of Fundamentals van **Lucas & Mira** (tot 19:00) — inschrijven hieronder"
-        }
-      },
-      {
-        "time": "19:00",
-        "item": {
-          "en": "Milonga, part two — until 24:00",
-          "nl": "Milonga, deel twee — tot 24:00 uur"
-        }
       }
     ],
     "notes": [
@@ -339,6 +339,12 @@
         "text": {
           "en": "A **surprise performance** during the evening.",
           "nl": "Een **verrassingsoptreden** in de loop van de avond."
+        }
+      },
+      {
+        "text": {
+          "en": "During the break you can go for dinner nearby — see the [list of restaurants](https://docs.google.com/document/d/e/2PACX-1vR5SSCCw4GTTamJdutWcEnxkJPiEZeI30u4TKl0OrycvGRde-Dq5JCz3zPbobkFOMbWjSqjLpU-nVtz/pub).",
+          "nl": "In de pauze kun je in de buurt gaan eten — zie de [lijst met restaurants](https://docs.google.com/document/d/e/2PACX-1vR5SSCCw4GTTamJdutWcEnxkJPiEZeI30u4TKl0OrycvGRde-Dq5JCz3zPbobkFOMbWjSqjLpU-nVtz/pub)."
         }
       },
       {
