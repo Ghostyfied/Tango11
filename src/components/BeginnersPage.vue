@@ -1,18 +1,17 @@
 <script setup>
 import { computed } from 'vue'
 import BokehLights from './BokehLights.vue'
-import flyerEn from '../assets/img/beginners-flyer-nov-en.jpeg'
-import flyerNl from '../assets/img/beginners-flyer-nov-nl.jpeg'
+import flyer from '../assets/img/beginners-flyer-dec-nl.jpeg'
 import { lang, usePageMeta } from '../i18n/index.js'
 
 usePageMeta('beginners')
 
-// The flyer exists in both languages; show the one matching the site language
-const poster = computed(() => (lang.value === 'nl' ? flyerNl : flyerEn))
+// The December flyer exists in Dutch only; the alt text follows the site language
+const poster = flyer
 const posterAlt = computed(() =>
   lang.value === 'nl'
-    ? 'Gratis beginnersles Argentijnse tango — Alma del Sur. Zondag 15 november, 18.00–19.00 uur, Willem de Zwijgerkerk, Olympiaweg 14, Amsterdam-Zuid. Les van Michael & Alfonsina (België / Argentinië). Daarna gratis toegang tot de salon.'
-    : 'Free beginners class Argentine tango — Alma del Sur. Sunday 15 November, 6–7 pm, Willem de Zwijgerkerk, Olympiaweg 14, Amsterdam. Taught by Michael & Alfonsina (Belgium / Argentina). Free entry to the salon afterwards.',
+    ? 'Gratis beginnersles Argentijnse tango — Alma del Sur. Zondag 20 december, 14.30–15.30 uur, Willem de Zwijgerkerk, Olympiaweg 14, Amsterdam-Zuid. Daarna gratis toegang tot de salon.'
+    : 'Free beginners class Argentine tango — Alma del Sur. Sunday 20 December, 14:30–15:30, Willem de Zwijgerkerk, Olympiaweg 14, Amsterdam-Zuid. Free entry to the salon afterwards.',
 )
 </script>
 
