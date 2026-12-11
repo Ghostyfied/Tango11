@@ -312,12 +312,21 @@
       {
         "time": "14:30",
         "item": {
-          "en": "Free [beginners class](beginners/) by **Lucas & Mira** (until 15:30)",
-          "nl": "Gratis [beginnersles](beginners/) door **Lucas & Mira** (tot 15:30)"
+          "en": "Free [beginners class](beginners/) by **Julia Ozols & Sebastian Coli Bazzini** (until 15:30)",
+          "nl": "Gratis [beginnersles](beginners/) door **Julia Ozols & Sebastian Coli Bazzini** (tot 15:30)"
         },
-        "photo": "lucas-mira.jpg",
-        "photoAlt": "Lucas Malec & Mira van de Griendt",
-        "photoPos": "40% 24%"
+        "photos": [
+          {
+            "file": "JuliaSebastian_1.jpeg",
+            "alt": "Julia Ozols & Sebastian Coli Bazzini",
+            "pos": "50% 62%"
+          },
+          {
+            "file": "JuliaSebastian_2.jpeg",
+            "alt": "Julia Ozols & Sebastian Coli Bazzini — the embrace",
+            "pos": "36% 16%"
+          }
+        ]
       },
       {
         "time": "15:30",
