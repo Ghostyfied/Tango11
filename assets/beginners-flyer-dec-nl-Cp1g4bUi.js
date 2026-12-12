@@ -1,0 +1,1 @@
+var e=``+new URL(`beginners-flyer-dec-nl-CJfYOjo9.jpeg`,import.meta.url).href;export{e as t};
